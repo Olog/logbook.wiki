@@ -24,3 +24,21 @@ You can configure Olog by modifying [configuretion.js](https://github.com/Olog/l
   * 4 - Thursday,
   * 5 - Friday,
   * 6 - Saturday.
+
+ * `numberOfLogsPerLoad`
+  The number of Log entries loaded per request. Logs will be displayed in the middle pane. When user scrolls to the end of the list, next numberOfLogsPerLoad Log entries will be appended. Recommended values are between 20 and 500.
+  
+ * `filtersCookieName`
+  When user selects filters from the left pane those filters are saved into a cookie so data can be moved from one page to another. Name of the cookie can be changed to the user likings so it can be more easily found and deleted if necessary.
+  
+ * `sessionCookieName`
+  User credentials are saved so user doesn't have to sign in every time he makes an authenticated REST request. Name of the cookie can be changed to the user likings so it can be more easily found and deleted if necessary.
+  
+ * `writeLogs`
+  Some developers console output statements may still be present in the code. In production environment we can disable al of them by setting writeLogs to false.
+  
+ * `firstPageName`
+  Some servers can have default page name set to something different than index.html. We can set firstPageName and repair the file name so we do not have to change server settings.
+  
+ * `keyMap`
+  Object holds key, value pairs and represents the map between user search input and olog-service search query. If some other keys are more intuitive than proposed ones, they can be added to the object. For example if user enters `tag: tag1,tag2,tag3` this will be converted to `...&tag=tag1,tag2,tag3...`
