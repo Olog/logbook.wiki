@@ -42,3 +42,15 @@ You can configure Olog by modifying [configuretion.js](https://github.com/Olog/l
   
  * `keyMap`
   Object holds key, value pairs and represents the map between user search input and olog-service search query. If some other keys are more intuitive than proposed ones, they can be added to the object. For example if user enters `tag: tag1,tag2,tag3` this will be converted to `...&tag=tag1,tag2,tag3...`
+
+ * `timeFilter`
+ When using time based search, reserved words are defined to make search more intuitive. User can enter a number and then a reserved word e.g. `from: last 9 mins`. Everything before the number is ignored and everything after the number is checked against time filter map. If map exists for specific input, input is converted to seconds and multiplied by a number. Product is then passed to the search query. More maps can be added to support other inputs.
+ 
+ * `createdFromFilterDefinition`
+ Array of created from filters that are displayed in the left pane. Filter object must have name and value defined and value must be recognized by `timeFilter` object.
+ 
+ * `imageSizes`
+ List of image attachments sizes, default selected size and current selected size.
+ 
+ * `backwardImageSizesMap`
+ When a size is selected we want to have a reference back to an object.
