@@ -57,3 +57,26 @@ You can configure Olog by modifying [configuretion.js](https://github.com/Olog/l
 
  * `updateInterval`
  Update interval in seconds. After this time has elapsed system will check if new Log entries were created. If `updateInterval` is set to `-1`, checking will be disabled.
+
+ * `settingsCookieName`
+Olog settings e.g. pane widths are saved in the cookie with this name.
+
+ * `smallScreenResolutionWidth`
+Maximum width of small resolution. If Olog will be displayed in smaller width, panes will be stacked one upon each other and filters will be closed. If this constant is changes, constant should also be changed in `style.css` file.
+
+ * `levels`
+Available Log entry levels. If levels change on the server side, this array should be changed to support new levels.
+
+After those properties another group of properties follows. Those properties will be listed and their usage explained but should not be changed by the user.
+
+ * `searchURL`
+Current search URL.
+
+ * `selectedLog`
+Id of the Log entry currently displayed
+
+ * `modalWindows`
+Path to the html that contains modal windows. Modal windows can be displayed on top of more than one html so their code is separated from the file they are ran from.
+
+ * `templates`
+Path to the html that contains templates. Modal windows can be used in more than one html so their code is separated from the file they are used in.
