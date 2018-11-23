@@ -1,4 +1,4 @@
-You can configure Olog by modifying [configuretion.js](https://github.com/Olog/logbook/blob/master/Olog/public_html/static/js/configuration.js) file. What follows are descriptions of variables and their values that can be changed by the user.
+You can configure Olog by modifying [configuration.js](https://github.com/Olog/logbook/blob/master/Olog/public_html/static/js/configuration.js) file. What follows are descriptions of variables and their values that can be changed by the user.
 
  * `serviceurl`
  Variable holds URL of the running olog-service. URL must include `resources` folder like in the example. Beware of the port number because service can be ran on http and https addresses at the same time.
